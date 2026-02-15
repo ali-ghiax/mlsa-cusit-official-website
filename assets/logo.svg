@@ -1,0 +1,11 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="MLSA CUSIT">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0067C5" />
+      <stop offset="100%" stop-color="#00A4EF" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#0F172A" />
+  <rect x="10" y="10" width="44" height="44" rx="10" fill="url(#g)" />
+  <path d="M20 24h8v16h-4v-6h-4v-4h4v-2h-4v-4zm16 0h4l6 16h-4l-1-3h-6l-1 3h-4l6-16zm1.8 9.6h3.4L30 26.8l-2.2 6.8z" fill="white"/>
+</svg>
